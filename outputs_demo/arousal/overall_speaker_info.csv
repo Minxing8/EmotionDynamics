@@ -1,0 +1,2 @@
+speaker_id,time,Turn,utteranceId,number_emo_utterances,row_num,speaker_emotion_value,number_emo_words,emo_lexical_mean,time_num,time_prep,emo_std,emo_mean,dist_home_base,disp_count,low_disp_count,high_disp_count,disp_dist,disp_length,rise_rate,recovery_rate,low_rise_rate,low_recovery_rate,high_rise_rate,high_recovery_rate,peak_dist,num_window_steps,Identifier,emotion
+user1,9,8,8,7,17.666666666666668,0.8357333333333333,7,0.8228571428571428,2,0.6666666666666666,0.02045515419969582,0.8357333333333333,0,1,1,1,,,,,,,,,0.0,3,mySentences,arousal

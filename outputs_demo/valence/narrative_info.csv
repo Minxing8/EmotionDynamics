@@ -1,0 +1,9 @@
+Identifier,speaker_id,emotion,speaker_utterance_index,global_utterance_index,speaker_rolling_window_index,speaker_word_index,speaker_word,speaker_emo_state_position,speaker_emo_state_is_peak,speaker_emo_displacement_counter,speaker_emo_displacement_number,speaker_emo_state_value,speaker_emo_in_home_base,speaker_emo_distance_home_base
+mySentences,user1,valence,1,4,0,1,trust,0,False,0,0,0.754,False,0.0
+mySentences,user1,valence,2,5,1,2,sad,0,False,0,0,0.599,False,0.0
+mySentences,user1,valence,3,6,2,3,feel,0,False,0,0,0.599,False,0.0
+mySentences,user1,valence,3,6,3,4,disgusted,0,False,0,0,0.4111999999999999,False,0.0
+mySentences,user1,valence,4,7,4,5,excited,0,False,0,0,0.5748,False,0.0
+mySentences,user1,valence,5,8,5,6,feel,0,False,0,0,0.5576000000000001,False,0.0
+mySentences,user1,valence,5,8,6,7,worried,0,False,0,0,0.5314,False,0.0
+mySentences,user1,valence,6,9,7,8,surprised,0,False,0,0,0.5278,False,0.0

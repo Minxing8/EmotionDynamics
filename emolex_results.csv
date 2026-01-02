@@ -1,0 +1,11 @@
+speaker,time,text,dominant_emotion,sadness,joy,anticipation,trust,surprise,positive,fear,disgust,anger,negative
+user1,1,I am very happy today!,joy,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+user1,2,This makes me angry.,disgust,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0
+user1,3,I feel so joyful when I see my friends.,joy,1.0,3.0,1.0,3.0,1.0,3.0,1.0,2.0,2.0,2.0
+user1,4,I am terrified of the dark.,sadness,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+user1,5,I trust my family.,trust,0.0,0.0,0.0,2.0,0.0,1.0,0.0,0.0,0.0,0.0
+user1,6,I am sad about the news.,sadness,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+user1,7,I feel disgusted by this food.,sadness,2.0,2.0,1.0,2.0,1.0,2.0,2.0,2.0,2.0,2.0
+user1,8,I am excited for tomorrow.,anticipation,0.0,1.0,2.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0
+user1,9,I feel worried about exams.,joy,1.0,2.0,1.0,1.0,2.0,2.0,1.0,1.0,1.0,1.0
+user1,10,I am surprised by the results.,joy,0.0,1.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0

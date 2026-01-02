@@ -1,0 +1,2 @@
+Identifier,speaker_id,emotion,speaker_emo_displacement_number,displacement_peak_dist,displacment_length,displacement_rise_rate,displacement_recovery_rate,displacement_position,displacement_home-to-low_rate,displacement_low-to-home_rate,displacement_home-to-high_rate,displacement_high-to-home_rate
+mySentences,user1,arousal,0,0.0,1,0.0,0.0,neutral,0.0,0.0,0.0,0.0

@@ -1,0 +1,4 @@
+Identifier,speaker_id,global_utterance_index,utterance_text,Turn
+mySentences,user1,7,I am excited for tomorrow.,7
+mySentences,user1,8,I feel worried about exams.,8
+mySentences,user1,9,I am surprised by the results.,9

@@ -1,0 +1,2 @@
+idCol,time,Turn,utteranceId,NumTurns,row_num,dominance,number_emo_words,dominance_straight_mean,time_num,time_prep,dominance_emo_std,dominance_emo_mean,dist_home_base,disp_num,disp_count,low_disp_count,high_disp_count,disp_dist,disp_length,rise_rate,recovery_rate,low_rise_rate,low_recovery_rate,high_rise_rate,high_recovery_rate,peak_dist,speaker_num_steps,Identifier
+user1,8,7,7,5,15,0.529,5,0.529,1,1.0,,0.529,,1,1,1,1,,,,,,,,,0.0,1,mySentences
